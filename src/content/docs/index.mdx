@@ -9,11 +9,16 @@ hero:
 import CardAnim from '../../components/CardAnim.astro';
 import CardLightbox from '../../components/CardLightbox.astro';
 
-<div class="home-product-image">
+<div class="home-hero">
   <img src="/images/render2.jxl" alt="param8 controller" />
+  <div class="home-hero-text">
+    <h1>Control. See. Perform.</h1>
+    <div class="hero-cta-buttons">
+      <a href="#features" class="hero-cta-btn hero-cta-btn--secondary">Learn more</a>
+      <a href="/order" class="hero-cta-btn hero-cta-btn--primary">Order — 189€</a>
+    </div>
+  </div>
 </div>
-
-# Control. See. Perform.
 
 ## Features
 
@@ -29,7 +34,7 @@ import CardLightbox from '../../components/CardLightbox.astro';
     <img src="/images/white_rhodes.jpeg" alt="" loading="lazy" />
     <div class="feature-card-text">
       <h3>24 User Presets + 2 Ableton Modes</h3>
-      <p>24 fully configurable User presets + dedicated Ableton Global and Device modes.</p>
+      <p>24 fully configurable User presets + dedicated Ableton Global and Device modes. Including customizable DAW actions.</p>
     </div>
   </div>
   <div class="feature-card">
@@ -43,7 +48,7 @@ import CardLightbox from '../../components/CardLightbox.astro';
     <img src="/images/black_action.jpeg" alt="" loading="lazy" />
     <div class="feature-card-text">
       <h3>Latch & Revert</h3>
-      <p>Latch changes, then apply all at once for dramatic transitions. Or snapshot and revert everything in one press.</p>
+      <p>Tweak your controls silently, then apply all at once for dramatic transitions. Or create a snapshot and revert everything in one press. Now with smooth transitions !</p>
     </div>
   </div>
   <div class="feature-card">
@@ -61,14 +66,14 @@ import CardLightbox from '../../components/CardLightbox.astro';
     </div>
   </div>
   <div class="feature-card">
-    <img src="/images/3param8.jpeg " alt="" loading="lazy" />
+    <img src="/images/3param8.jpeg" alt="" loading="lazy" />
     <div class="feature-card-text">
       <h3>Modular</h3>
       <p>Connect several units as one bigger controller: param16, param24, param32…</p>
     </div>
   </div>
   <div class="feature-card">
-    <img src="/images/white_desk.jpeg " alt="" loading="lazy" />
+    <img src="/images/white_desk.jpeg" alt="" loading="lazy" />
     <div class="feature-card-text">
       <h3>An independent project</h3>
       <p>param8 is made in France, from design to assembly, by a single maker. 🇫🇷</p>
@@ -79,12 +84,38 @@ import CardLightbox from '../../components/CardLightbox.astro';
 <CardAnim />
 <CardLightbox />
 
+<div style="width: min(100%, 960px); margin: 1.5rem auto; padding: 0 1rem;">
+  <div style="background: var(--sl-color-gray-6); border: 1px solid var(--sl-color-gray-4); border-radius: 10px; padding: 1.5rem 2rem;">
+    <p style="text-align: center; font-size: 1.1rem; font-weight: 700; color: #fff; margin: 0 0 1.25rem;">What's new in v1.1</p>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; align-items: start;">
+      <div>
+        <ul style="margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem;">
+          <li style="font-size: 0.88rem;"><strong>DAW Actions everywhere</strong> — customize the Global mode or User presets with DAW actions.</li>
+          <li style="font-size: 0.88rem;"><strong>Smooth transitions</strong> — Latch &amp; Revert can now glide.</li>
+          <li style="font-size: 0.88rem;"><strong>On-device Settings</strong> — adjust brightness and other settings directly on param8.</li>
+          <li style="font-size: 0.88rem;"><strong>Quantized display</strong> — stepped and on/off parameters shown as blocks.</li>
+        </ul>
+        <p style="margin: 1rem 0 0; font-size: 0.8rem; color: var(--sl-color-gray-3);"><a href="/docs/whats-new/">Full details →</a></p>
+      </div>
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 6px;">
+        <iframe
+          src="https://www.youtube.com/embed/cr7thbC_Lnw"
+          title="param8 v1.1"
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</div>
 
 <div style="max-width: 720px; margin: 2rem auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe
       src="https://www.youtube.com/embed/T8VPQbaNBUg"
-      title="Param8 demo video"
+      title="param8 demo"
       style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen
@@ -105,10 +136,9 @@ import CardLightbox from '../../components/CardLightbox.astro';
 | **Connection** | USB-C (class-compliant MIDI) |
 | **Compatibility** | Ableton Live (dedicated remote script), any DAW via MIDI |
 | **Accessories** | USB-C Cable and 45° stands |
-| **Dimensions** | L = 20 cm l=7.5cm  h=2cm
+| **Dimensions** | L = 20 cm &nbsp; l = 7.5 cm &nbsp; h = 2 cm |
 
 </div>
-
 
 ## Pricing & availability
 
@@ -124,6 +154,6 @@ import CardLightbox from '../../components/CardLightbox.astro';
 
 #### Estimated delivery time : 2-3 weeks
 
-#### Order <a href="/order">here</a>
+<a href="/order" class="hero-cta-btn hero-cta-btn--primary" style="margin-top: 1.25rem;">Order — 189€</a>
 
 </div>
